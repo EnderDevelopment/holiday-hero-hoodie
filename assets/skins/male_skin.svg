@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <!-- Head -->
+    <rect x="16" y="0" width="32" height="32" fill="#8B4513" />
+    <!-- Hair -->
+    <rect x="16" y="0" width="32" height="8" fill="#8B4513" />
+    <rect x="16" y="8" width="32" height="4" fill="#A0522D" />
+    <rect x="16" y="12" width="32" height="4" fill="#8B4513" />
+    <!-- Eyes -->
+    <rect x="24" y="16" width="4" height="4" fill="#6A5ACD" />
+    <rect x="36" y="16" width="4" height="4" fill="#6A5ACD" />
+    <!-- Mouth -->
+    <rect x="28" y="24" width="8" height="2" fill="#000000" />
+    <!-- Body -->
+    <rect x="20" y="32" width="24" height="16" fill="#FFFFFF" />
+    <!-- Hoodie -->
+    <rect x="20" y="32" width="24" height="16" fill="#FFFFFF" />
+    <!-- USA Flag on Back -->
+    <rect x="20" y="32" width="24" height="8" fill="#FFFFFF" />
+    <rect x="20" y="40" width="24" height="8" fill="#B22234" />
+    <rect x="20" y="48" width="24" height="8" fill="#3C3B6E" />
+    <!-- Tassels -->
+    <rect x="20" y="32" width="2" height="16" fill="#000000" />
+    <rect x="42" y="32" width="2" height="16" fill="#000000" />
+    <!-- Pants -->
+    <rect x="20" y="48" width="24" height="8" fill="#000000" />
+    <!-- Sneakers -->
+    <rect x="20" y="56" width="8" height="8" fill="#000000" />
+    <rect x="36" y="56" width="8" height="8" fill="#000000" />
+</svg>
